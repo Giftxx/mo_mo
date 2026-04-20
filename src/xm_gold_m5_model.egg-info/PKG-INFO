@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: xm-gold-m5-model
+Version: 0.1.0
+Summary: M5 meta-model pipeline for XM gold trading signals.
+Requires-Python: >=3.11
+Requires-Dist: joblib>=1.4.0
+Requires-Dist: lightgbm>=4.0.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: pandas>=2.2.0
+Requires-Dist: pyarrow>=15.0.0
+Requires-Dist: scikit-learn>=1.5.0

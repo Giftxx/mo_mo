@@ -1,0 +1,23 @@
+[project]
+name = "xm-gold-m5-model"
+version = "0.1.0"
+description = "M5 meta-model pipeline for XM gold trading signals."
+requires-python = ">=3.11"
+dependencies = [
+  "joblib>=1.4.0",
+  "lightgbm>=4.0.0",
+  "numpy>=1.26.0",
+  "pandas>=2.2.0",
+  "pyarrow>=15.0.0",
+  "scikit-learn>=1.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
